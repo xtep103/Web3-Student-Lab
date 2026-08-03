@@ -4,6 +4,8 @@ import re
 import subprocess
 import sys
 
+import utils.transport
+import utils.session
 def parse_issues(filepath):
     if not os.path.exists(filepath):
         print(f"Error: File {filepath} does not exist")
